@@ -22,7 +22,7 @@ Sıfırdan, yalnızca Türkçe verilerle eğitilmiş 109.5M parametreli küçük
 - Akıl yürütme, hesap, uzun metin tutarlılığı zayıf. Gerçek kişiler hakkındaki ifadelere güvenmeyin.
 
 ## Lisans / yayın notu
-Yayımlanmadan önce veri lisansları (özellikle TDK ve Belleten) için hukuki görüş alınmalıdır. Şu an yalnızca iç kullanım.
+Ön eğitim ve ince ayar verisinde TDK sözlüğü (az miktar) ve Belleten (TTK, lisansı açık değil) bulunur. Bu verilerin hakları ilgili kurumlara aittir; ağırlıkları ticari amaçla kullanmadan önce hukuki görüş alın. Kod MIT lisanslıdır.
 
 ## v0.3 farkı: kaynaklı (RAG) mod
 - v0.2 üzerine 2.000 adım RAG ince ayarı (48 bin "Kaynak … Soru:" örneği, ~%10 "Verilen kaynaklarda bu bilgi yok." örneği).

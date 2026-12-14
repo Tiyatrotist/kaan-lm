@@ -1,4 +1,4 @@
-# Kaan-orta v0.4 ADAY-1 (deneme, yayında DEĞİL; 2026-11-27)
+# Kaan-orta v0.4 ADAY-1 (deneme sürümü; sohbet uygulamasında yayında değildi; 2026-11-27)
 
 537M parametreli Kaan-orta, sohbet ince ayarı SFT-3, 48 bin parçalı tokenizer (data/tokenizer_v2).
 - Kaynak checkpoint: `workspaces/kaan-orta-sohbet-3/cikti/cikti/son.pt` — sha256 `9162966af2bf35816d8bb14ee85c72965066997443870e89e5b29b5a3c70ee68`
