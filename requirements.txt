@@ -1,0 +1,11 @@
+# Çalıştırmak için (sohbet sunucusu + CLI)
+torch
+sentencepiece
+numpy
+pyyaml
+fastapi
+uvicorn
+pydantic
+# Eğitim ve veri hattı için ek olarak
+tqdm
+pyarrow

@@ -1,0 +1,42 @@
+# Kaan-mini — sunucuda (CPU, i5-6500, 7.7 GB RAM) öğrenme ve deney boyu.
+# Hedef: ~15M parametre. "bilgi" komutuyla tam sayıyı görün:
+#   ./source/kaan.sh --ayar config/kaan-mini.yaml bilgi
+# Ders: source/dersler/04-egitim.md
+model_adi: kaan
+
+model:
+  sozluk_boyutu: 32000      # tüm Kaan ailesi aynı tokenizer'ı paylaşır
+  baglam_uzunlugu: 256      # CPU için kısa tutuldu; GPU'da 1024
+  katman_sayisi: 8
+  bas_sayisi: 4
+  gizli_boyut: 256
+  dropout: 0.0
+
+egitim:
+  deney_adi: kaan-mini      # çıktılar: workspaces/kaan-mini/
+  toplu_boyut: 8
+  birikim_adimi: 4          # etkin batch: 8*4*256 = 8.192 token/adım
+  # Ölçüm (i5-6500, 4 çekirdek): ~600 token/sn => adım başı ~14 sn.
+  # (1. tur) 2000 adım ≈ 8 saat ≈ 16M token. Daha uzun eğitim için artırın; yarıda kesilirse
+  # 'egit' komutu son.pt'den devam eder.
+  en_fazla_adim: 13000      # 2. tur: 2000. adımdan (son.pt) devam; 11000 adım x ~14 sn ≈ 43 saat
+  ogrenme_orani: 1.0e-3     # küçük modeller daha büyük öğrenme oranını kaldırır
+  en_dusuk_ogrenme_orani: 1.0e-4
+  isinma_adimi: 100
+  agirlik_azaltma: 0.1
+  gradyan_kirpma: 1.0
+  degerlendirme_araligi: 250
+  degerlendirme_adimi: 20
+  kayit_araligi: 100
+  anlik_kayit_araligi: 250
+  ornek_araligi: 500
+  gunluk_araligi: 10
+  cihaz: otomatik
+  cpu_is_parcacigi: 4
+
+veri:
+  ham_klasor: data/ham
+  islenmis_klasor: data/islenmis
+  tokenizer_klasor: data/tokenizer
+  sohbet_klasor: data/sohbet
+  dogrulama_orani: 0.01

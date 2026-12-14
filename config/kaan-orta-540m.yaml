@@ -1,0 +1,38 @@
+# Kaan-orta (v0.4) — 110M'in ~5 katı (537M). Kullanıcı hedefi 2026-10-16: "parametre sayısını 5'e katlamak".
+# Bütçe ve gerekçe: source/docs/superpowers/specs/2026-10-16-v04-genisletme.md
+# Sözlük 48k = tokenizer v2 (Görev 10). Prova koşusu v1 verisiyle sozluk_boyutu 32000'e çekilerek yapılır (hız farkı ihmal edilebilir).
+model_adi: kaan
+
+model:
+  sozluk_boyutu: 48000
+  baglam_uzunlugu: 2048
+  katman_sayisi: 24
+  bas_sayisi: 20            # baş boyutu 64
+  gizli_boyut: 1280
+  dropout: 0.0
+  aktivasyon_kaydi: true    # T4 16 GB: 537M ağırlık+gradyan+Adam ≈ 8.6 GB; ara çıktılar ancak böyle sığar (prova ölçer)
+
+egitim:
+  deney_adi: kaan-orta
+  toplu_boyut: 4            # GPU başına; prova en büyük sığan değeri belirler
+  birikim_adimi: 32         # 2 GPU'da 16'ya bölünür → adım başı 4×16×2×2048 ≈ 262 bin token
+  en_fazla_adim: 21500      # ≈ 5.64 mr token = v3 verisinin 1 turu (bilgi.json: 5.646.858.612)
+  ogrenme_orani: 3.0e-4     # büyük model: 110M'in yarısı
+  en_dusuk_ogrenme_orani: 3.0e-5
+  isinma_adimi: 1500
+  devam_isinma_adimi: 10   # parça başı ~520 adım; 50 (110M varsayılanı) her parçada ~%5 kayıp. Optimizer durumu kayıttan geliyor.
+  agirlik_azaltma: 0.1
+  gradyan_kirpma: 1.0
+  degerlendirme_araligi: 500
+  degerlendirme_adimi: 40
+  kayit_araligi: 250        # 9 saatlik oturum kesilirse en fazla ~250 adım kaybolur
+  gunluk_araligi: 10
+  optimizer_turu: adamw8bit   # prova 1 (toplu 4, olağan AdamW) ilk geri yayılımda bellek aştı (14.6 GB T4)
+  cihaz: otomatik
+
+veri:
+  ham_klasor: data/ham_v3/derleme   # fineweb2/ ham parquet, derlemeye zaten girdi
+  islenmis_klasor: data/islenmis_v3
+  tokenizer_klasor: data/tokenizer_v2
+  sohbet_klasor: data/sohbet
+  dogrulama_orani: 0.005

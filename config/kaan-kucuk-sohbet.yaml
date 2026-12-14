@@ -1,0 +1,27 @@
+# Kaan-küçük (110M) sohbet ince ayarı — Kaggle'da tek GPU ile ~30 dk.
+# Model mimarisi temel checkpoint'ten (en_iyi.pt) okunur; yalnızca eğitim/veri ayarları kullanılır.
+#   ./source/bulut/kaggle_is.py gonder --slug kaan-sohbet-1 --ayar config/kaan-kucuk-sohbet.yaml --mod ince-ayar \
+#       --onceki kaan-egitim-3 --veri-ek kaan-sohbet-v2 --dakika 90
+# Ders: source/dersler/06-ince-ayar.md
+model_adi: kaan
+
+egitim:
+  deney_adi: kaan-kucuk-sohbet-v2
+  toplu_boyut: 16
+  birikim_adimi: 2
+  en_fazla_adim: 4500       # ~69 bin örnek x ~2 tur (32 örnek/adım)
+  ogrenme_orani: 6.0e-5      # ön eğitim tepe değerinin (6e-4) 1/10'u: öğrendiklerini unutmasın
+  en_dusuk_ogrenme_orani: 6.0e-6
+  isinma_adimi: 50
+  agirlik_azaltma: 0.0
+  degerlendirme_araligi: 250
+  degerlendirme_adimi: 20
+  kayit_araligi: 500
+  anlik_kayit_araligi: 500
+  ornek_araligi: 1000000      # ön eğitim örnekleri sohbet için anlamsız; kapalı
+  gunluk_araligi: 25
+  cihaz: otomatik
+
+veri:
+  tokenizer_klasor: data/tokenizer
+  sohbet_klasor: data/sohbet
