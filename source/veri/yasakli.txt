@@ -1,0 +1,20 @@
+# Diyalog verisinde istenmeyen küfür/hakaret kökleri (düzenli ifade, küçük harf; sözcük başında eşleşir).
+# Az ve açık tutuldu: yanlış ret (ör. "götür") olmasın diye kısa/çok anlamlı kökler yazılmadı ya da tam sözcük yazıldı.
+siktir
+sikeyim
+sikerim
+sikik
+amk\b
+aq\b
+amına
+amcık
+orospu
+piç\b
+yarra[kğ]
+pezevenk
+kahpe
+ibne
+gavat
+yavşak
+şerefsiz
+göt\b

@@ -1,0 +1,17 @@
+[project]
+name = "cekirdek"
+version = "0.1.0"
+description = "Türkçe dil modeli ailesinin (Alfabe: Kaan, Ceren, Bilge...) ortak çekirdeği"
+requires-python = ">=3.10"
+dependencies = ["torch", "sentencepiece", "numpy", "pyyaml", "tqdm"]
+
+[project.optional-dependencies]
+gelistirme = ["pytest", "datasets"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["cekirdek"]
+py-modules = ["kaan_cli"]

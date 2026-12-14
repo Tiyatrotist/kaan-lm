@@ -1,0 +1,35 @@
+# Kaan-küçük — ücretsiz bulut GPU'sunda (Kaggle T4/P100) asıl ön eğitim boyu.
+# Hedef: ~110M parametre (GPT-2 small sınıfı). İdeal veri: ~2 milyar token.
+# Ders: source/dersler/07-bulut-gpu.md
+model_adi: kaan
+
+model:
+  sozluk_boyutu: 32000
+  baglam_uzunlugu: 1024
+  katman_sayisi: 12
+  bas_sayisi: 12
+  gizli_boyut: 768
+  dropout: 0.0
+
+egitim:
+  deney_adi: kaan-kucuk
+  toplu_boyut: 8            # T4 (16 GB) için; bellek yetmezse 4 yapıp birikim_adimi'nı ikiye katlayın
+  birikim_adimi: 16         # etkin batch: 8*16*1024 = ~131k token/adım
+  en_fazla_adim: 15000      # ~2 milyar token
+  ogrenme_orani: 6.0e-4
+  en_dusuk_ogrenme_orani: 6.0e-5
+  isinma_adimi: 500
+  agirlik_azaltma: 0.1
+  gradyan_kirpma: 1.0
+  degerlendirme_araligi: 500
+  degerlendirme_adimi: 50
+  kayit_araligi: 500        # Kaggle oturumu kesilirse son.pt'den devam edilir
+  gunluk_araligi: 20
+  cihaz: otomatik
+
+veri:
+  ham_klasor: data/ham
+  islenmis_klasor: data/islenmis
+  tokenizer_klasor: data/tokenizer
+  sohbet_klasor: data/sohbet
+  dogrulama_orani: 0.01
