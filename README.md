@@ -11,7 +11,7 @@ Kaan, Alfabe model ailesinin ilk üyesidir. Bu depo; modelin kodunu, eğitim hat
 ## 5 dakikada çalıştır
 1. Python 3.10+ ve bu depo.
 2. `pip install -r requirements.txt`
-3. Model dosyalarını indirip `releases/guncel/` klasörüne koy (bkz. [modeller/INDIR.md](modeller/INDIR.md)).
+3. Modeli indir: `hf download Tiyatrotist/kaan-kucuk --local-dir releases/guncel` (bkz. [modeller/INDIR.md](modeller/INDIR.md)).
 4. `python baslat.py`
 
 Tarayıcı açılır: http://127.0.0.1:8751. GPU gerekmez. Küçük model CPU'da birkaç saniyede cevap verir.

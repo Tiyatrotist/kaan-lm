@@ -1,10 +1,17 @@
 # Model dosyaları
 
-Ağırlıklar depoya konmaz (büyük). Ayrı indirilir ve `releases/<ad>/` klasörüne açılır.
+Ağırlıklar depoya konmaz (büyük). Hugging Face'ten indirilir ve `releases/<ad>/` klasörüne konur.
 
-| Model | Boyut | Klasör | Dosyalar |
+| Model | Boyut | İndir | Klasör |
 |---|---|---|---|
-| **Kaan-küçük v0.3.3** (109,5M parametre, sıfırdan Türkçe) | ~420 MB | `releases/guncel/` | `model.pt`, `tokenizer.model`, `tokenizer.vocab`, `komut.json` |
-| **Kaan-orta v0.4 aday** (537M parametre, int8) | ~920 MB | `releases/kaan-orta-v0.4/` | `model.pt`, `komut.json` (+ `tokenizer_v2`) |
+| **Kaan-küçük v0.3.3** (109,5M parametre, önerilen) | ~420 MB | https://huggingface.co/Tiyatrotist/kaan-kucuk | `releases/guncel/` |
+| **Kaan-orta v0.4 aday** (537M parametre, int8, deneme) | ~920 MB | https://huggingface.co/Tiyatrotist/kaan-orta | `releases/kaan-orta-v0.4/` |
 
-İndirme bağlantıları yayınlandığında bu tabloya eklenecek. Her modelin ayrıntılı kartı bu klasörde.
+Komutla indirmek için:
+
+```bash
+pip install -U huggingface_hub
+hf download Tiyatrotist/kaan-kucuk --local-dir releases/guncel
+```
+
+Her klasörde `model.pt`, `tokenizer.model`, `tokenizer.vocab`, `komut.json` olmalı. Ayrıntılı model kartları bu klasörde ve Hugging Face sayfalarında.
