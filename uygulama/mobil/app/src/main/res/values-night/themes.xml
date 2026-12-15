@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Koyu mod pencere teması: açılışta beyaz flaş olmasın diye pencere zemini koyu (KaanRenkleri.koyuZemin). -->
+<resources>
+    <style name="Theme.Kaan" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#17181A</item>
+    </style>
+</resources>

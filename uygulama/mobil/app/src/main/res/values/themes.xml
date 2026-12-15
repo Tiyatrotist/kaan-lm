@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pencere teması: AppCompat'siz sade tema; asıl görünümü Compose KaanTema belirler. Pencere zemini açık zemin (KaanRenkleri.acikZemin). -->
+<resources>
+    <style name="Theme.Kaan" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#F3F4F4</item>
+    </style>
+</resources>

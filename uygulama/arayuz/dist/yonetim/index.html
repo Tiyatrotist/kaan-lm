@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr" data-tema="sistem">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Kaan · Yönetim</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../yazi/yazi.css?v=20261207174954">
+  <link rel="stylesheet" href="../stil/tokenlar.css?v=20261207174954">
+  <link rel="stylesheet" href="../stil/taban.css?v=20261207174954">
+  <link rel="stylesheet" href="../stil/bilesenler.css?v=20261207174954">
+  <link rel="stylesheet" href="../stil/hareket.css?v=20261207174954">
+  <link rel="stylesheet" href="yonetim.css?v=20261207174954">
+  <script src="../js/tema-erken.js?v=20261207174954"></script>
+  <script type="module" src="yonetim.js?v=20261207174954"></script>
+</head>
+<body class="yonetim">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-geri" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+      <symbol id="i-tik" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-begen" viewBox="0 0 24 24"><path d="M7.5 11v9H5a1.5 1.5 0 0 1-1.5-1.5v-6A1.5 1.5 0 0 1 5 11h2.5zm0 0 3.4-6.2a1.9 1.9 0 0 1 3.5 1.3L13.7 10h4.8a2 2 0 0 1 2 2.4l-1.2 5.9a2.2 2.2 0 0 1-2.2 1.7H7.5"/></symbol>
+      <symbol id="i-begenme" viewBox="0 0 24 24"><path transform="rotate(180 12 12)" d="M7.5 11v9H5a1.5 1.5 0 0 1-1.5-1.5v-6A1.5 1.5 0 0 1 5 11h2.5zm0 0 3.4-6.2a1.9 1.9 0 0 1 3.5 1.3L13.7 10h4.8a2 2 0 0 1 2 2.4l-1.2 5.9a2.2 2.2 0 0 1-2.2 1.7H7.5"/></symbol>
+      <symbol id="i-kitap" viewBox="0 0 24 24"><path d="M12 6.5C10.2 5.2 7.6 4.6 4 4.8v13c3.6-.2 6.2.4 8 1.7 1.8-1.3 4.4-1.9 8-1.7v-13c-3.6-.2-6.2.4-8 1.7zM12 6.5v13"/></symbol>
+      <symbol id="i-kopyala" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.6"/><path d="M5 15V7a3 3 0 0 1 3-3h8"/></symbol>
+      <symbol id="i-sil" viewBox="0 0 24 24"><path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12"/></symbol>
+      <symbol id="i-indir" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 19h14"/></symbol>
+      <symbol id="i-arti" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-yenile" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></symbol>
+    </defs>
+  </svg>
+  <a class="atla" href="#ana">İçeriğe geç</a>
+
+  <header class="y-ust">
+    <a class="y-marka" href="/" aria-label="Sohbete dön"><span id="y_logo" class="y-logo" aria-hidden="true"></span><span class="y-marka-ad">Yönetim</span></a>
+    <nav class="y-sekmeler" aria-label="Bölümler">
+      <button type="button" class="y-sekme" id="sekme_degerlendir" aria-pressed="true">Değerlendir</button>
+      <button type="button" class="y-sekme" id="sekme_kullanicilar" aria-pressed="false">Kullanıcılar</button>
+      <button type="button" class="y-sekme" id="sekme_ozet" aria-pressed="false">Sürümler</button>
+      <button type="button" class="y-sekme" id="sekme_basvurular" aria-pressed="false">Başvurular</button>
+    </nav>
+    <a class="metin-dugme y-don" href="/"><svg class="simge" aria-hidden="true"><use href="#i-geri"/></svg><span>Sohbete dön</span></a>
+  </header>
+
+  <main id="ana" class="y-ana" tabindex="-1">
+    <p class="y-durum" id="y_durum" role="status">Yükleniyor…</p>
+
+    <!-- Değerlendirme: süzgeç + liste + ayrıntı -->
+    <section class="y-degerlendir" id="bolum_degerlendir" hidden aria-label="Değerlendir">
+      <div class="y-suzgec">
+        <div class="segment y-durum-secim" role="radiogroup" aria-label="Durum">
+          <label><input type="radio" name="durum" value="yeni" checked><span>Bekleyen</span></label>
+          <label><input type="radio" name="durum" value="degerlendirildi"><span>Değerlendirilen</span></label>
+          <label><input type="radio" name="durum" value="atlandi"><span>Atlanan</span></label>
+          <label><input type="radio" name="durum" value="hepsi"><span>Hepsi</span></label>
+        </div>
+        <label class="y-secim"><span>Sürüm</span><select id="suz_surum"><option value="">Hepsi</option></select></label>
+        <label class="y-secim"><span>Tür</span><select id="suz_tur"><option value="">Hepsi</option></select></label>
+        <span class="y-sayi" id="y_sayi" aria-live="polite"></span>
+      </div>
+      <div class="y-izgara">
+        <div class="y-liste-kap">
+          <ul class="y-liste" id="y_liste" aria-label="Kayıtlar"></ul>
+          <button type="button" class="metin-dugme y-daha" id="y_daha" hidden>Daha fazla yükle</button>
+        </div>
+        <article class="y-ayrinti" id="y_ayrinti" aria-live="polite"></article>
+      </div>
+    </section>
+
+    <!-- Kullanıcılar: kullanım, rıza, puan güvenilirliği; davetler -->
+    <section class="y-kullanicilar" id="bolum_kullanicilar" hidden aria-label="Kullanıcılar"></section>
+
+    <!-- Sürümler: kullanıcı puanlaması + çekirdeğin Kaan-Konuşma-Test ölçüleri + gerçek kullanım ölçüleri -->
+    <section class="y-ozet" id="bolum_ozet" hidden aria-label="Sürümler"></section>
+
+    <!-- Başvurular: beta başvuruları (e-posta doğrulanmış) → onay + davet postası -->
+    <section class="y-basvurular" id="bolum_basvurular" hidden aria-label="Başvurular"></section>
+  </main>
+</body>
+</html>

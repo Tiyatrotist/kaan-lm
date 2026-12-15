@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "tr.com.tiyatrotist.kaan",
+      "sha256_cert_fingerprints": [
+        "88:69:53:BC:F1:42:8B:57:D0:46:7B:22:5A:B6:73:35:F6:3F:4F:62:57:D0:35:0C:C4:CB:83:25:DD:5B:92:49",
+        "<RELEASE_SHA256>"
+      ]
+    }
+  }
+]

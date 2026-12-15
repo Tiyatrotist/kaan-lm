@@ -1,0 +1,17 @@
+# Alfabe
+
+> Alfabe, Türkçeyle doğan yapay zekâ ailesidir; ilk üyesi Kaan (Kaan yapay zekâ, Kaan AI), Türkçe sohbet yapay zekâsıdır.
+
+Alfabe'nin modelleri sıfırdan, Türkçe metinle eğitilir. Kaan Türkçe sohbet eder ve beta aşamasındadır. Ceren (görsel üretimi) ve Bilge (uzun yazı: makale, inceleme) planlanıyor; henüz yayında değil. Alfabe'yi kurucu tek başına geliştiriyor. Slogan: Harfi harfine Türkçe.
+
+## Bağlantılar
+
+- [Kaan](https://kaan.tiyatrotist.com.tr/): Türkçe sohbet yapay zekâsı
+- [Kaan hakkında](https://kaan.tiyatrotist.com.tr/hakkinda): Kaan'ın ne olduğu ve nasıl çalıştığı
+- [Sık sorulan sorular](https://kaan.tiyatrotist.com.tr/sss): Kaan hakkında sorular ve cevaplar
+- [Kaan'ın modeli](https://kaan.tiyatrotist.com.tr/model): Parametre sayısı, veri ilkeleri, kaynaklı cevaplar ve sınırlar
+- [Geliştirme günlüğü](https://kaan.tiyatrotist.com.tr/gunluk): Kaan'ın nasıl geliştirildiğini anlatan tarihli notlar
+- [Gizlilik](https://alfabe.tiyatrotist.com.tr/gizlilik): Alfabe sitesinin gizlilik metni
+- [İletişim](https://alfabe.tiyatrotist.com.tr/iletisim): Genel sorular, basın ve iş birlikleri
+- [Marka kiti](https://alfabe.tiyatrotist.com.tr/marka): Logolar, renkler ve kısa tanıtım metni
+- [Geliştirici](https://tiyatrotist.com.tr/): kurucu

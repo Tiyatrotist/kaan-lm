@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="kaan_a_sor">Kaan’a sor</string>
+    <!-- Ana ekran bileşeni -->
+    <string name="bilesen_aciklama">Kaan’a yazarak, konuşarak ya da sesli sohbetle sor</string>
+    <string name="bilesen_yaz_ad">Kaan’a yazarak sor</string>
+    <string name="bilesen_mikrofon_ad">Konuşarak sor</string>
+    <string name="bilesen_sesli_ad">Sesli sohbet</string>
+    <string name="site" translatable="false">https://kaan.tiyatrotist.com.tr/</string>
+    <!-- Site ile uygulamanın birbirini doğrulaması (karşılığı sitede /.well-known/assetlinks.json) -->
+    <string name="asset_statements" translatable="false">[{\"relation\": [\"delegate_permission/common.handle_all_urls\"], \"target\": {\"namespace\": \"web\", \"site\": \"https://kaan.tiyatrotist.com.tr\"}}]</string>
+</resources>

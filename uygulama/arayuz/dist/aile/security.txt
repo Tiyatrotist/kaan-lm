@@ -1,0 +1,5 @@
+Contact: mailto:iletisim@example.com
+Expires: 2027-10-19T00:00:00.000Z
+Preferred-Languages: tr, en
+Canonical: https://alfabe.tiyatrotist.com.tr/.well-known/security.txt
+Policy: https://alfabe.tiyatrotist.com.tr/iletisim

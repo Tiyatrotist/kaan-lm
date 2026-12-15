@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kullanıcıya görünen metinler (Türkçe). -->
+<resources>
+    <string name="app_name">Kaan</string>
+    <string name="kaan_a_sor">Kaan\'a sor</string>
+</resources>

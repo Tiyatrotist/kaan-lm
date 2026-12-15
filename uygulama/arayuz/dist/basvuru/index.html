@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="tr" data-tema="sistem">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Kaan beta'ya başvur: sıfırdan Türkçe eğitilen küçük yapay zekâ modeli Kaan'ı ilk deneyenlerden ol.">
+  <title>Kaan · Beta başvurusu</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../yazi/yazi.css?v=20261207174954">
+  <link rel="stylesheet" href="../stil/tokenlar.css?v=20261207174954">
+  <link rel="stylesheet" href="../stil/taban.css?v=20261207174954">
+  <link rel="stylesheet" href="../stil/bilesenler.css?v=20261207174954">
+  <link rel="stylesheet" href="../stil/hareket.css?v=20261207174954">
+  <link rel="stylesheet" href="basvuru.css?v=20261207174954">
+  <script src="../js/tema-erken.js?v=20261207174954"></script>
+  <script type="module" src="basvuru.js?v=20261207174954"></script>
+</head>
+<body class="basvuru-sayfa">
+  <main class="giris-kart basvuru-kart" id="ana">
+    <div class="giris-logo" id="b_logo" aria-hidden="true"></div>
+    <p class="basvuru-aile">Alfabe ailesinden</p>
+
+    <!-- 1) Form -->
+    <section id="b_form_bolum">
+      <h1>Kaan beta’ya başvur</h1>
+      <p class="giris-aciklama">Kaan, sıfırdan Türkçe eğitilen küçük bir yapay zekâ modeli. Şu an tek bir ev sunucusunda çalıştığı için kontenjan sınırlı; başvuruları okuyup davetleri e-postayla gönderiyoruz.</p>
+      <form id="b_form" novalidate>
+        <label for="b_ad">Adın <span class="b-istege">(isteğe bağlı)</span></label>
+        <input id="b_ad" name="ad" type="text" autocomplete="given-name" maxlength="40">
+
+        <label for="b_eposta">E-posta adresin</label>
+        <input id="b_eposta" name="eposta" type="email" autocomplete="email" inputmode="email" maxlength="254" required spellcheck="false">
+
+        <label for="b_neden">Kaan’ı ne için kullanmak istersin? <span class="b-istege">(isteğe bağlı)</span></label>
+        <textarea id="b_neden" name="neden" rows="3" maxlength="400" placeholder="Örneğin: Türkçe sohbet denemek, ödev, merak…"></textarea>
+
+        <div class="b-tuzak" aria-hidden="true">
+          <label for="b_web">Web siten</label>
+          <input id="b_web" name="web_sitesi" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <label class="b-riza">
+          <input id="b_riza" type="checkbox" required>
+          <span>Başvurum için adımın, e-posta adresimin ve notumun işlenmesini; postaların <b>Resend</b> (ABD şirketi, Avrupa sunucusu) üzerinden gönderilmesini kabul ediyorum. <a href="/tanitim/gizlilik.html#basvuru" target="_blank" rel="noopener">Ayrıntılar</a></span>
+        </label>
+
+        <button class="giris-dugme" id="b_dugme" type="submit">Başvur</button>
+        <p class="giris-ileti" id="b_ileti" role="alert" hidden></p>
+      </form>
+    </section>
+
+    <!-- 2) Sonuç / doğrulama -->
+    <section id="b_sonuc" class="b-sonuc" hidden aria-live="polite">
+      <span class="b-sonuc-simge" aria-hidden="true"></span>
+      <h1 id="b_sonuc_baslik"></h1>
+      <p class="giris-aciklama" id="b_sonuc_metin"></p>
+      <a class="giris-dugme b-kayit" id="b_kayit" href="/" hidden>Hesap oluştur</a>
+      <a class="metin-dugme" id="b_yeniden" href="/basvuru/" hidden>Yeniden başvur</a>
+    </section>
+
+    <p class="giris-alt">Davet kodun var mı? <a href="/">Giriş yap</a> · <a href="/tanitim/sss.html">Sık sorulanlar</a></p>
+  </main>
+</body>
+</html>

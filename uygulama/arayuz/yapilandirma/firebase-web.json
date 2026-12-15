@@ -1,0 +1,11 @@
+{
+  "_not": "Firebase web yapılandırması (proje Kaan, <firebase-proje>; sahibi geliştirici, Spark/ücretsiz). Gizli DEĞİLDİR: tarayıcı kodunda görünür. Analytics ve Gemini kapalı. Giriş: E-posta/Şifre + Google açık; izinli alan adı kaan.tiyatrotist.com.tr. 2026-11-12. Google OAuth web istemcisi: izinli kaynak https://kaan.tiyatrotist.com.tr, dönüş /giris/google. Posta şablon dili Türkçe.",
+  "apiKey": "<FIREBASE_WEB_API_KEY>",
+  "authDomain": "<firebase-proje>.firebaseapp.com",
+  "projectId": "<FIREBASE_PROJE>",
+  "storageBucket": "<firebase-proje>.firebasestorage.app",
+  "messagingSenderId": "<FIREBASE_GONDEREN_ID>",
+  "appId": "<FIREBASE_APP_ID>",
+  "googleIstemciKimligi": "<oauth-istemci-kimligi>",
+  "googleDonus": "https://kaan.tiyatrotist.com.tr/giris/google"
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ana ekran bileşeni, koyu tema (stil/tokenlar.css koyu belirteçleri) -->
+<resources>
+    <color name="b_yuzey">#1F2123</color>
+    <color name="b_yuzey2">#292C2E</color>
+    <color name="b_murekkep">#ECEFEF</color>
+    <color name="b_murekkep2">#A2A8AB</color>
+    <color name="b_tas_ustu">#03201E</color>
+</resources>
