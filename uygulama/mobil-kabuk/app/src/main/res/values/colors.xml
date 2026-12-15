@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sitenin koyu zemini (manifest background_color/theme_color ile aynı) -->
+<resources>
+    <color name="zemin">#17181A</color>
+    <!-- Ana ekran bileşeni: sitenin açık tema belirteçleri (stil/tokenlar.css); koyusu values-night -->
+    <color name="b_yuzey">#FCFCFC</color>
+    <color name="b_yuzey2">#E7E9E9</color>
+    <color name="b_murekkep">#1A1C1D</color>
+    <color name="b_murekkep2">#586062</color>
+    <color name="b_tas_ustu">#03201E</color>
+</resources>

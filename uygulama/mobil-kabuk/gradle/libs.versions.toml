@@ -1,0 +1,12 @@
+# Sürüm kataloğu: sürümler sabit; Studio'nun yükseltme önerileri reddedilir. AGP yalnız billing gereği 8.9.1 (Gradle 8.11.1 aynı).
+[versions]
+agp = "8.9.1"   # billing 1.2.0 → androidx.browser 1.10.0: AGP ≥ 8.9.1 ve compileSdk 36 ister
+androidbrowserhelper = "2.5.0"
+billing = "1.2.0"   # androidbrowserhelper billing modülü; içinde Play Billing Library 8.3.0
+
+[libraries]
+androidbrowserhelper = { group = "com.google.androidbrowserhelper", name = "androidbrowserhelper", version.ref = "androidbrowserhelper" }
+androidbrowserhelper-billing = { group = "com.google.androidbrowserhelper", name = "billing", version.ref = "billing" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }

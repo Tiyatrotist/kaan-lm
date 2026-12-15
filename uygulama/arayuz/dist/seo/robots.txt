@@ -1,0 +1,9 @@
+# Herkese izin (yapay zekâ botları dahil); yalnız API ve yönetim/giriş yolları kapalı.
+User-agent: *
+Allow: /
+Disallow: /v1/
+Disallow: /yonetim/
+Disallow: /basvuru/
+Disallow: /giris/
+
+Sitemap: https://kaan.tiyatrotist.com.tr/sitemap.xml

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ana ekran bileşeni (KaanBileseni): [taş K  Kaan'a sor ............ (mikrofon) (taş: sesli sohbet)]
+     Sitedeki yazı kutusunun küçük ikizi: aynı renkler, aynı düğme sırası. RemoteViews: yalnız izinli görünümler. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:minHeight="56dp"
+    android:background="@drawable/bilesen_zemin"
+    android:gravity="center_vertical"
+    android:orientation="horizontal"
+    android:paddingStart="6dp"
+    android:paddingEnd="6dp">
+
+    <LinearLayout
+        android:id="@+id/bilesen_yaz"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:layout_weight="1"
+        android:background="@drawable/bilesen_dokunma"
+        android:contentDescription="@string/bilesen_yaz_ad"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingStart="12dp"
+        android:paddingEnd="8dp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="22dp"
+            android:adjustViewBounds="true"
+            android:importantForAccessibility="no"
+            android:src="@drawable/bilesen_k" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:ellipsize="end"
+            android:fontFamily="sans-serif"
+            android:maxLines="1"
+            android:text="@string/kaan_a_sor"
+            android:textColor="@color/b_murekkep2"
+            android:textSize="16sp" />
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/bilesen_mikrofon"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:background="@drawable/bilesen_daire"
+        android:contentDescription="@string/bilesen_mikrofon_ad"
+        android:padding="11dp"
+        android:src="@drawable/bilesen_mikrofon" />
+
+    <FrameLayout
+        android:id="@+id/bilesen_sesli"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:layout_marginStart="6dp"
+        android:contentDescription="@string/bilesen_sesli_ad">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:src="@drawable/bilesen_tas" />
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:importantForAccessibility="no"
+            android:padding="11dp"
+            android:src="@drawable/bilesen_dalga" />
+    </FrameLayout>
+</LinearLayout>

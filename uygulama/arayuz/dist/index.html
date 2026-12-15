@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="tr" data-tema="sistem">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Kaan yapay zekâ (Kaan AI): sıfırdan Türkçe eğitilen ücretsiz yerli sohbet modeli. Hesap aç, Türkçe sor, Türkçe cevap al.">
+  <title>Kaan yapay zekâ (Kaan AI) — Türkçe sohbet</title>
+  <link rel="canonical" href="https://kaan.tiyatrotist.com.tr/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Kaan","alternateName":["Kaan AI","Kaan yapay zekâ","Kaan yapay zeka"],"url":"https://kaan.tiyatrotist.com.tr/","inLanguage":"tr","publisher":{"@type":"Organization","name":"Alfabe","url":"https://alfabe.tiyatrotist.com.tr/"}}</script>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="simge/apple-touch-icon.png">
+  <meta name="theme-color" content="#F3F4F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#17181A" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Kaan">
+  <link rel="stylesheet" href="yazi/yazi.css?v=20261207174954">
+  <link rel="stylesheet" href="stil/tokenlar.css?v=20261207174954">
+  <link rel="stylesheet" href="stil/taban.css?v=20261207174954">
+  <link rel="stylesheet" href="stil/bilesenler.css?v=20261207174954">
+  <link rel="stylesheet" href="stil/hareket.css?v=20261207174954">
+  <script src="js/tema-erken.js?v=20261207174954"></script>
+  <script type="module" src="js/ana.js?v=20261207174954"></script>
+</head>
+<body>
+  <!-- Simge takımı: <use href="#i-..."> ile kullanılır -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="firuze-gradyan" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#0B7C77"/><stop offset="0.4" stop-color="#1DB8AB"/><stop offset="0.65" stop-color="#6FE3D3"/><stop offset="1" stop-color="#12A399"/>
+      </linearGradient>
+      <symbol id="i-arti" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+      <symbol id="i-yukari" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+      <symbol id="i-durdur" viewBox="0 0 24 24"><rect x="6.5" y="6.5" width="11" height="11" rx="2.6" fill="currentColor" stroke="none"/></symbol>
+      <symbol id="i-goz" viewBox="0 0 24 24"><path d="M2.5 12s3.5-6.5 9.5-6.5 9.5 6.5 9.5 6.5-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+      <symbol id="i-kilit" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2.6"/><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"/></symbol>
+      <symbol id="i-kisi" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.8 20c1-3.6 3.8-5.4 7.2-5.4s6.2 1.8 7.2 5.4"/></symbol>
+      <symbol id="i-klavye" viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="11" rx="2.6"/><path d="M7 10.5h.01M10.3 10.5h.01M13.7 10.5h.01M17 10.5h.01M8 14h8"/></symbol>
+      <symbol id="i-sol" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+      <symbol id="i-mikrofon" viewBox="0 0 24 24"><rect x="9" y="3.5" width="6" height="11" rx="3"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v2.5"/></symbol>
+      <symbol id="i-ses" viewBox="0 0 24 24"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9.2a4 4 0 0 1 0 5.6M18.2 6.6a7.6 7.6 0 0 1 0 10.8"/></symbol>
+      <symbol id="i-kopyala" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2.6"/><path d="M5 15V7a3 3 0 0 1 3-3h8"/></symbol>
+      <symbol id="i-yenile" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 5v6h-6"/></symbol>
+      <symbol id="i-sil" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></symbol>
+      <symbol id="i-kalem" viewBox="0 0 24 24"><path d="M4 20l1-4L16 5a2.1 2.1 0 0 1 3 3L8 19z"/></symbol>
+      <symbol id="i-ay" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+      <symbol id="i-gun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M18.4 5.6L17 7M7 17l-1.4 1.4"/></symbol>
+      <symbol id="i-atac" viewBox="0 0 24 24"><path d="M20 11.5l-7.8 7.8a4.6 4.6 0 0 1-6.5-6.5l8.2-8.2a3 3 0 0 1 4.3 4.3l-8.2 8.2a1.5 1.5 0 0 1-2.2-2.2l7.5-7.5"/></symbol>
+      <symbol id="i-belge" viewBox="0 0 24 24"><path d="M7 3.5h7l4 4V19a1.5 1.5 0 0 1-1.5 1.5h-9.5A1.5 1.5 0 0 1 5.5 19V5A1.5 1.5 0 0 1 7 3.5zM14 3.5v4h4M8.5 12h7M8.5 15.5h5"/></symbol>
+      <symbol id="i-kapat" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+      <symbol id="i-ayar" viewBox="0 0 24 24"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></symbol>
+      <symbol id="i-asagi" viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></symbol>
+      <symbol id="i-tik" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+      <symbol id="i-ara" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.4-4.4"/></symbol>
+      <symbol id="i-panel" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3.2"/><path d="M9.5 4.5v15"/></symbol>
+      <symbol id="i-igne" viewBox="0 0 24 24"><path d="M12 17v5"/><path d="M9 10.8a2 2 0 0 1-1.1 1.8l-1.8.9A2 2 0 0 0 5 15.2V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.8a2 2 0 0 0-1.1-1.8l-1.8-.9A2 2 0 0 1 15 10.8V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z"/></symbol>
+      <symbol id="i-indir" viewBox="0 0 24 24"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></symbol>
+      <symbol id="i-daha" viewBox="0 0 24 24"><circle cx="5.5" cy="12" r="1.3" fill="currentColor"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/><circle cx="18.5" cy="12" r="1.3" fill="currentColor"/></symbol>
+      <symbol id="i-bilgi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+      <symbol id="i-disari" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8M18 14v4a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h4"/></symbol>
+      <symbol id="i-begen" viewBox="0 0 24 24"><path d="M7.5 11v9H5a1.5 1.5 0 0 1-1.5-1.5v-6A1.5 1.5 0 0 1 5 11h2.5zm0 0 3.4-6.2a1.9 1.9 0 0 1 3.5 1.3L13.7 10h4.8a2 2 0 0 1 2 2.4l-1.2 5.9a2.2 2.2 0 0 1-2.2 1.7H7.5"/></symbol>
+      <symbol id="i-begenme" viewBox="0 0 24 24"><path transform="rotate(180 12 12)" d="M7.5 11v9H5a1.5 1.5 0 0 1-1.5-1.5v-6A1.5 1.5 0 0 1 5 11h2.5zm0 0 3.4-6.2a1.9 1.9 0 0 1 3.5 1.3L13.7 10h4.8a2 2 0 0 1 2 2.4l-1.2 5.9a2.2 2.2 0 0 1-2.2 1.7H7.5"/></symbol>
+      <symbol id="i-paylas" viewBox="0 0 24 24"><path d="M12 14.5V4M8 8l4-4 4 4M5 12.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5.5"/></symbol>
+      <symbol id="i-paylasildi" viewBox="0 0 24 24"><path d="M5 12.5V18a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5.5M8.5 9.5l2.6 2.6L16 6.8"/></symbol>
+      <symbol id="i-gorsel" viewBox="0 0 24 24"><rect x="4" y="4.5" width="16" height="15" rx="2.5"/><circle cx="9" cy="9.5" r="1.6"/><path d="M4.5 17l4.5-4.5 3.5 3.5 2.5-2.5 4.5 4.5"/></symbol>
+      <symbol id="i-dalga" viewBox="0 0 24 24"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 10.5v3"/></symbol>
+      <symbol id="i-kitap" viewBox="0 0 24 24"><path d="M12 6.5C10.2 5.2 7.6 4.6 4 4.8v13c3.6-.2 6.2.4 8 1.7 1.8-1.3 4.4-1.9 8-1.7v-13c-3.6-.2-6.2.4-8 1.7zM12 6.5v13"/></symbol>
+      <symbol id="i-elmas" viewBox="0 0 24 24"><path d="M7 4.5h10l3.5 5L12 20 3.5 9.5z"/><path d="M3.5 9.5h17"/></symbol>
+      <symbol id="i-grafik" viewBox="0 0 24 24"><path d="M4 5v14h16M7.5 14.5l3.5-4 3 2.5 4.5-6"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="atla" href="#yazi_kutusu">Yazı alanına geç</a>
+
+  <div class="uygulama" id="uygulama" data-kenar="acik" data-cekmece="kapali">
+    <!-- Kenar çubuğu: sohbet listesi -->
+    <aside class="kenar" id="kenar" aria-label="Sohbetler">
+      <div class="kenar-ic">
+        <div class="kenar-ust">
+          <div class="marka"><span class="marka-yazi" id="marka_yazi"></span></div>
+          <!-- Görünmez: çekmece kaydırarak kapanır (skill §2b-1); ekran okuyucu ve klavye için kapatma yolu -->
+          <button type="button" class="sr-only" id="cekmece_kapat">Sohbet listesini kapat</button>
+        </div>
+        <button type="button" class="yeni-sohbet" id="yeni_sohbet">
+          <svg class="simge" aria-hidden="true"><use href="#i-arti"/></svg><span>Yeni sohbet</span>
+        </button>
+        <button type="button" class="kenar-bag" id="durum_ac"><svg class="simge" aria-hidden="true"><use href="#i-grafik"/></svg><span>Dürüm Endeksi</span></button>
+        <label class="arama" id="arama_kap" hidden>
+          <svg class="simge" aria-hidden="true"><use href="#i-ara"/></svg>
+          <input type="search" id="sohbet_ara" placeholder="Sohbetlerde ara" autocomplete="off" aria-label="Sohbetlerde ara">
+        </label>
+        <nav class="liste-kap" aria-label="Sohbet listesi">
+          <div class="sohbet-listesi" id="sohbet_listesi"><span class="etkin-isaretci" id="etkin_isaretci" aria-hidden="true"></span></div>
+          <p class="liste-bos" id="liste_bos" hidden>Henüz sohbet yok.</p>
+        </nav>
+        <div class="kenar-alt">
+          <div class="model-ozet" id="model_ozet" aria-live="polite">
+            <span class="durum-nokta" data-durum="kontrol"></span>
+            <span class="model-ozet-metin" id="model_ozet_metin">Bağlanıyor…</span>
+          </div>
+          <button type="button" class="simge-dugme" id="tema_dugme" aria-label="Temayı değiştir" title="Temayı değiştir">
+            <svg class="simge tema-ay" aria-hidden="true"><use href="#i-ay"/></svg>
+            <svg class="simge tema-gun" aria-hidden="true"><use href="#i-gun"/></svg>
+          </button>
+          <button type="button" class="simge-dugme" id="ayarlar_ac" aria-label="Ayarlar" title="Ayarlar (Ctrl+,)"><svg class="simge" aria-hidden="true"><use href="#i-ayar"/></svg></button>
+        </div>
+      </div>
+    </aside>
+    <div class="kenar-perde" id="kenar_perde" aria-hidden="true"></div>
+
+    <main class="ana" id="ana">
+      <header class="ust" id="ust">
+        <button type="button" class="simge-dugme" id="kenar_ac" aria-label="Sohbet listesini aç" aria-controls="kenar" aria-expanded="true"><svg class="simge" aria-hidden="true"><use href="#i-panel"/></svg></button>
+        <h1 class="ust-baslik" id="ust_baslik">Yeni sohbet</h1>
+        <span class="durum-rozet" id="durum_rozet" data-durum="kontrol"><span class="durum-nokta" data-durum="kontrol"></span><span id="durum_yazi">Bağlanıyor</span></span>
+        <button type="button" class="simge-dugme" id="sohbet_menu" aria-label="Sohbet menüsü" title="Sohbet menüsü" aria-haspopup="menu" aria-expanded="false" hidden><svg class="simge" aria-hidden="true"><use href="#i-daha"/></svg></button>
+      </header>
+
+      <div class="serit" id="serit" role="status">
+        <div class="serit-ic">
+          <div class="serit-govde">
+            <svg class="simge" aria-hidden="true"><use href="#i-bilgi"/></svg>
+            <span id="serit_yazi"></span>
+            <button type="button" class="metin-dugme" id="serit_dene">Tekrar dene</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sayfa-kap">
+        <div class="sayfa" id="sayfa" tabindex="-1">
+          <div class="sayfa-ic">
+            <section class="bos" id="bos" aria-labelledby="bos_baslik">
+              <h2 class="sr-only" id="bos_baslik">Kaan’a hoş geldiniz</h2>
+              <div class="bos-yazi" id="bos_yazi"></div>
+              <p class="bos-alt">Merhaba. Ne sormak istersin?</p>
+              <ul class="oneriler" id="oneriler"></ul>
+              <button type="button" class="metin-dugme oneri-yenile" id="oneri_yenile"><svg class="simge" aria-hidden="true"><use href="#i-yenile"/></svg><span>Başka öneriler</span></button>
+            </section>
+            <div class="mesaj-listesi" id="mesaj_listesi" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Sohbet"></div>
+          </div>
+        </div>
+        <button type="button" class="alta-git" id="alta_git" hidden>
+          <svg class="simge" aria-hidden="true"><use href="#i-asagi"/></svg><span>En alta</span>
+        </button>
+      </div>
+
+      <footer class="yazi-alani">
+        <form class="yazi-kutu" id="yazi_form" autocomplete="off">
+          <div class="belge" id="belge" hidden></div>
+          <input type="file" id="belge_dosya" accept=".pdf,.docx,.txt,.md" hidden>
+          <div class="yazi-alan">
+            <textarea id="yazi_kutusu" rows="1" maxlength="2000" placeholder="Kaan'a yaz…" aria-label="Mesajın" enterkeyhint="send"></textarea>
+            <div class="yazi-arac">
+            <div class="arac-sol">
+            <button type="button" class="belge-dugme" id="belge_dugme" aria-label="Belge ekle" title="Belge ekle" hidden><svg class="simge" aria-hidden="true"><use href="#i-atac"/></svg></button>
+            <div class="efor" id="efor">
+              <button type="button" class="efor-dugme" id="efor_dugme" aria-haspopup="dialog" aria-expanded="false" title="Model ve efor">
+                <svg class="simge" aria-hidden="true"><use href="#i-ayar"/></svg><span id="efor_ad">Dengeli</span>
+              </button>
+            </div>
+            <button type="button" class="kaynak-dugme" id="kaynak_dugme" aria-pressed="false" aria-label="Kaynaklarla cevapla" hidden>
+              <svg class="simge" aria-hidden="true"><use href="#i-kitap"/></svg><span class="ad-uzun">Kaynaklarla cevapla</span><span class="ad-kisa">Kaynaklar</span><i class="kaynak-isik" aria-hidden="true"></i>
+            </button>
+            </div>
+            <div class="arac-sag">
+              <!-- Günlük hak halkası: dolu kısım harcanan token; üzerine gelince / dokununca ayrıntı -->
+              <div class="hak" id="hak" hidden>
+                <button type="button" class="hak-halka" id="hak_dugme" aria-expanded="false" aria-controls="hak_ayrinti" aria-label="Günlük kullanım hakkı">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><circle class="hak-iz" cx="12" cy="12" r="8.5"/><circle class="hak-dolu" id="hak_dolu" cx="12" cy="12" r="8.5" pathLength="100"/></svg>
+                </button>
+                <div class="hak-ayrinti" id="hak_ayrinti" role="tooltip"></div>
+              </div>
+              <button type="button" class="mikrofon" id="mikrofon" aria-pressed="false" aria-label="Konuşarak sor" title="Konuşarak sor" hidden><svg class="simge" aria-hidden="true"><use href="#i-mikrofon"/></svg></button>
+              <button type="button" class="sesli-giris" id="sesli_giris" aria-label="Sesli sohbet" title="Sesli sohbet" hidden>
+                <canvas class="tas-yuzey" id="sesli_tas" aria-hidden="true"></canvas>
+                <svg class="simge" aria-hidden="true"><use href="#i-dalga"/></svg>
+              </button>
+              <button type="submit" class="gonder" id="gonder" data-mod="gonder" aria-label="Gönder" aria-disabled="true">
+                <canvas class="tas-yuzey" id="gonder_tas" aria-hidden="true"></canvas>
+                <svg class="simge sim-gonder" aria-hidden="true"><use href="#i-yukari"/></svg>
+                <svg class="simge sim-durdur" aria-hidden="true"><use href="#i-durdur"/></svg>
+              </button>
+            </div>
+            </div>
+          </div>
+          <div class="yazi-alt">
+            <p class="uyari" id="uyari">Kaan küçük bir yapay zekâ modelidir; verdiği bilgiler yanlış olabilir. Önemli konularda başka kaynaklarla doğrulayın.</p>
+            <span class="kota" id="kota" hidden></span>
+            <span class="sayac" id="sayac" hidden></span>
+          </div>
+        </form>
+      </footer>
+    </main>
+  </div>
+
+  <!-- Açılış / model yükleniyor katmanı -->
+  <div class="acilis" id="acilis" role="status" aria-live="polite">
+    <div class="acilis-ic">
+      <div class="acilis-isaret" id="acilis_isaret" aria-hidden="true">
+        <!-- JS gelmeden ilk karede görünen logo (düz firuze): harfler CSS ile tek tek yükselir; taş hazır olunca üstüne taşlı logo belirir -->
+        <svg class="acilis-yedek" viewBox="-4 -6 332 112" focusable="false">
+          <g class="yedek-harf" style="--s:0"><path d="M0 9L9 0L24 0L24 100L9 100L0 91ZM56 0L86 0L22.5 82.7L22.5 42.7ZM49.5 48.7L88 100L56 100L22.5 57.3Z"/></g>
+          <g class="yedek-harf" style="--s:1"><g transform="translate(96 0)"><path d="M22 38L48 38L66 56L66 82L48 100L22 100L4 82L4 56ZM48 38L61 38L70 47L70 100L48 100ZM31 56L18 69L31 82L44 69Z"/></g></g>
+          <g class="yedek-harf" style="--s:2"><g transform="translate(174 0)"><path d="M22 38L48 38L66 56L66 82L48 100L22 100L4 82L4 56ZM48 38L61 38L70 47L70 100L48 100ZM31 56L18 69L31 82L44 69Z"/></g></g>
+          <g class="yedek-harf yedek-n" style="--s:3"><g transform="translate(252 0)"><path d="M11 100V67L29 49H41L59 67V100"/></g></g>
+        </svg>
+      </div>
+      <p class="acilis-yazi" id="acilis_yazi">Kaan hazırlanıyor…</p>
+    </div>
+  </div>
+
+  <!-- Giriş (products/kapi/kimlik.py): Google ya da e-posta/şifre (Firebase Authentication, sunucu üzerinden); beta için davet kodu.
+       Aynı ekran oturum açıkken "Hesabını bağla" olarak da açılır (data-bagla). Skill kaan-tasarim. -->
+  <div class="giris-ekrani" id="giris" role="dialog" aria-modal="true" aria-labelledby="giris_baslik" hidden>
+    <div class="giris-kart giris-v2" id="giris_kart" data-adim="ana">
+      <div class="giris-logo" id="giris_logo"></div>
+      <h2 id="giris_baslik">Kaan’a hoş geldin</h2>
+      <p class="giris-aciklama" id="giris_aciklama">Devam etmek için giriş yap ya da hesap oluştur.</p>
+
+      <div class="giris-adim" data-adim="ana">
+        <button type="button" class="giris-google" id="giris_google">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.4h6.5c-.3 1.5-1.1 2.7-2.4 3.6v3h3.8c2.3-2.1 3.6-5.1 3.6-8.7z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.8-3c-1.1.7-2.5 1.2-4.2 1.2-3.1 0-5.8-2.1-6.7-5H1.4v3.1C3.4 21.4 7.4 24 12 24z"/><path fill="#FBBC05" d="M5.3 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3V6.6H1.4C.5 8.2 0 10.1 0 12s.5 3.8 1.4 5.4l3.9-3.1z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.3.6 4.6 1.8l3.4-3.4C18 1.2 15.2 0 12 0 7.4 0 3.4 2.6 1.4 6.6l3.9 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>
+          <span>Google ile devam et</span>
+        </button>
+        <div class="giris-ayrac" aria-hidden="true"><span>ya da</span></div>
+        <div class="segment giris-sekme" role="radiogroup" aria-label="Giriş ya da kayıt">
+          <label><input type="radio" name="giris_mod" value="giris" checked><span>Giriş yap</span></label>
+          <label><input type="radio" name="giris_mod" value="kayit"><span>Hesap oluştur</span></label>
+        </div>
+        <form id="giris_eposta_form" class="giris-eposta" novalidate>
+          <label class="giris-alan"><span>E-posta</span><input id="giris_eposta" type="email" autocomplete="email" inputmode="email" spellcheck="false" maxlength="254" required></label>
+          <label class="giris-alan"><span>Şifre</span><input id="giris_parola" type="password" autocomplete="current-password" maxlength="128" required>
+            <button type="button" class="parola-goster" id="giris_parola_goster" aria-label="Şifreyi göster" aria-pressed="false"><svg class="simge" aria-hidden="true"><use href="#i-goz"/></svg></button></label>
+          <p class="giris-ipucu" id="giris_parola_ipucu" hidden>En az 8 karakter.</p>
+          <button class="giris-dugme" id="giris_eposta_dugme" type="submit">Giriş yap</button>
+          <button type="button" class="metin-dugme giris-unuttum" id="giris_sifre_unuttum">Şifremi unuttum</button>
+        </form>
+      </div>
+
+      <div class="giris-adim" data-adim="posta" hidden>
+        <div class="giris-posta-simge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.6"/><path d="M3.8 7l8.2 6 8.2-6"/></svg></div>
+        <p class="giris-posta-metin"><strong id="giris_posta_adres"></strong> adresine <strong>alfabe@example.com</strong>’den bir doğrulama bağlantısı gönderdik. Bağlantıya dokun, sonra giriş yap.</p>
+        <button type="button" class="giris-dugme" id="giris_posta_tamam">Doğruladım, giriş yap</button>
+        <button type="button" class="metin-dugme" id="giris_posta_yeniden">Postayı yeniden gönder</button>
+      </div>
+
+      <div class="giris-adim" data-adim="sifre" hidden>
+        <form id="giris_sifre_form" class="giris-eposta" novalidate>
+          <label class="giris-alan"><span>Yeni şifre</span><input id="giris_yeni_parola" type="password" autocomplete="new-password" minlength="8" maxlength="128" required></label>
+          <p class="giris-ipucu">En az 8 karakter.</p>
+          <button type="submit" class="giris-dugme" id="giris_sifre_kaydet">Şifremi kaydet</button>
+        </form>
+      </div>
+
+      <div class="giris-adim" data-adim="davet" hidden>
+        <form id="giris_form" novalidate>
+          <label for="giris_kod">Davet kodu</label>
+          <input id="giris_kod" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="KAAN-XXXX-XXXX" maxlength="64">
+          <button class="giris-dugme" id="giris_dugme" type="submit">Kodla gir</button>
+        </form>
+        <p class="giris-alt">Davetin yok mu? <button type="button" class="metin-dugme" id="giris_davetsiz">Hesap oluştur</button></p>
+      </div>
+
+      <p class="giris-ileti" id="giris_ileti" role="alert" hidden></p>
+      <p class="giris-dinlenme" id="giris_dinlenme" role="status" hidden>Kaan şu an dinleniyor; birkaç dakika sonra yeniden cevap verecek. Giriş yapabilirsin.</p>
+      <div class="giris-alt-satir">
+        <button type="button" class="metin-dugme" id="giris_geri" hidden>‹ Geri</button>
+        <button type="button" class="metin-dugme" id="giris_davet_ac">Davet kodum var</button>
+        <button type="button" class="metin-dugme" id="giris_vazgec" hidden>Vazgeç</button>
+      </div>
+      <p class="giris-yasal">Devam ederek <a href="/kosullar" target="_blank" rel="noopener">kullanım koşullarını</a> ve <a href="/gizlilik" target="_blank" rel="noopener">gizlilik metnini</a> kabul etmiş olursun.</p>
+    </div>
+  </div>
+
+  <!-- Tanışma (onboarding, js/tanisma.js): Cal AI kalıbından uyarlama — üstte geri + ilerleme çubuğu, ekran başına tek soru,
+       büyük seçenek kartları, altta tek "Devam". Her cevabın bir sonucu var (örnek sorular, cevap uzunluğu, ses, tema) ve
+       cevaplar YALNIZ bu cihazda durur, sunucuya gitmez. Yeni gelen için girişten önce; son adım → kayıt/giriş. -->
+  <div class="tanisma" id="tanisma" role="dialog" aria-modal="true" aria-label="Kaan’la tanış" hidden>
+    <div class="tanisma-ust">
+      <button type="button" class="simge-dugme tanisma-geri" id="tanisma_geri" aria-label="Geri"><svg class="simge"><use href="#i-sol"/></svg></button>
+      <div class="tanisma-ilerleme" id="tanisma_ilerleme" role="progressbar" aria-label="İlerleme" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+    </div>
+    <div class="tanisma-adimlar" id="tanisma_adimlar">
+      <section class="tanisma-adim karsilama" data-adim="merhaba" aria-labelledby="tn_merhaba">
+        <div class="tanisma-logo" id="tanisma_logo"></div>
+        <h2 id="tn_merhaba">Merhaba, ben Kaan.</h2>
+        <p>Sıfırdan ve yalnızca Türkçe metinle eğitildim. Birkaç soruyla seni tanıyayım, kendimi sana göre ayarlayayım.</p>
+      </section>
+      <section class="tanisma-adim tanit" data-adim="tanit" aria-labelledby="tn_tanit">
+        <h2 id="tn_tanit">Sor, konuş, öğren.</h2>
+        <p>Türkçeyle doğdum: sıfırdan ve yalnızca Türkçe metinle eğitildim. Seninle Türkçe düşünerek konuşurum.</p>
+        <ul class="tanisma-ozellik">
+          <li><span class="ayar-simge"><svg class="simge"><use href="#i-yukari"/></svg></span><span><strong>Sor, sohbet et</strong><small>Merak ettiğini yaz; cevabı yazılırken okursun.</small></span></li>
+          <li><span class="ayar-simge"><svg class="simge"><use href="#i-kitap"/></svg></span><span><strong>Kaynağıyla cevap</strong><small>Bilgi sorularında Vikipedi, Vikisözlük ve Vikikaynak’a bakar, kaynağı gösteririm.</small></span></li>
+          <li><span class="ayar-simge"><svg class="simge"><use href="#i-mikrofon"/></svg></span><span><strong>Konuşarak sor</strong><small>Mikrofona dokun ve konuş; istersen cevabı sesli okurum.</small></span></li>
+          <li><span class="ayar-simge"><svg class="simge"><use href="#i-kilit"/></svg></span><span><strong>Ücretsiz ve reklamsız</strong><small>Günlük bir kullanım hakkın var; her gece yenilenir.</small></span></li>
+        </ul>
+      </section>
+      <section class="tanisma-adim" data-adim="amac" data-coklu aria-labelledby="tn_amac">
+        <h2 id="tn_amac">Benimle en çok ne yapacaksın?</h2>
+        <p>Birden fazla seçebilirsin. Sohbet ekranındaki örnek soruları buna göre seçerim.</p>
+        <div class="secenekler" role="group" aria-labelledby="tn_amac">
+          <button type="button" class="secenek" data-deger="ogren" aria-pressed="false"><span class="ayar-simge"><svg class="simge"><use href="#i-kitap"/></svg></span><span><strong>Ders ve öğrenme</strong><small>Bir konuyu anlamak, tekrar etmek</small></span></button>
+          <button type="button" class="secenek" data-deger="dil" aria-pressed="false"><span class="ayar-simge"><svg class="simge"><use href="#i-kalem"/></svg></span><span><strong>Kelimeler ve yazı</strong><small>Anlam, örnek cümle, yazım</small></span></button>
+          <button type="button" class="secenek" data-deger="merak" aria-pressed="false"><span class="ayar-simge"><svg class="simge"><use href="#i-ara"/></svg></span><span><strong>Merak ettiklerim</strong><small>Kim, ne, nerede: kaynağıyla</small></span></button>
+          <button type="button" class="secenek" data-deger="sohbet" aria-pressed="false"><span class="ayar-simge"><svg class="simge"><use href="#i-yukari"/></svg></span><span><strong>Sohbet</strong><small>Laflamak, Kaan’ı tanımak</small></span></button>
+        </div>
+      </section>
+      <section class="tanisma-adim" data-adim="uzunluk" aria-labelledby="tn_uzunluk">
+        <h2 id="tn_uzunluk">Cevaplarım ne uzunlukta olsun?</h2>
+        <p>Kısa cevaplar daha çabuk gelir. Sonra yazı alanının yanındaki efor düğmesinden değiştirebilirsin.</p>
+        <div class="secenekler" role="radiogroup" aria-labelledby="tn_uzunluk">
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="60"><span class="secenek-cizgi" style="--n:1" aria-hidden="true"><i></i></span><span><strong>Kısa ve öz</strong><small>Bir iki cümle</small></span></button>
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="120"><span class="secenek-cizgi" style="--n:2" aria-hidden="true"><i></i><i></i></span><span><strong>Dengeli</strong><small>Bir paragraf</small></span><em class="onerilen">Önerilen</em></button>
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="240"><span class="secenek-cizgi" style="--n:3" aria-hidden="true"><i></i><i></i><i></i></span><span><strong>Ayrıntılı</strong><small>Birkaç paragraf, daha geç gelir</small></span></button>
+        </div>
+      </section>
+      <section class="tanisma-adim" data-adim="ses" aria-labelledby="tn_ses">
+        <h2 id="tn_ses">Cevapları sesli okuyayım mı?</h2>
+        <p>Okuma telefonunun kendi sesiyle yapılır; ses hiçbir yere gitmez.</p>
+        <div class="secenekler" role="radiogroup" aria-labelledby="tn_ses">
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="kapali"><span class="ayar-simge"><svg class="simge"><use href="#i-klavye"/></svg></span><span><strong>Hayır</strong><small>Yalnız yazıyla</small></span></button>
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="sesle"><span class="ayar-simge"><svg class="simge"><use href="#i-mikrofon"/></svg></span><span><strong>Konuşarak sorunca</strong><small>Mikrofonla sorduğunda okurum</small></span><em class="onerilen">Önerilen</em></button>
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="her"><span class="ayar-simge"><svg class="simge"><use href="#i-ses"/></svg></span><span><strong>Her cevapta</strong><small>Yazarken sesli de okurum</small></span></button>
+        </div>
+      </section>
+      <section class="tanisma-adim" data-adim="tema" aria-labelledby="tn_tema">
+        <h2 id="tn_tema">Hangi görünüm?</h2>
+        <p>Dokununca hemen görürsün.</p>
+        <div class="secenekler tema-secenek" role="radiogroup" aria-labelledby="tn_tema">
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="sistem"><span class="tema-onizleme sistem" aria-hidden="true"><i></i><i></i></span><strong>Cihazımla aynı</strong></button>
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="acik"><span class="tema-onizleme acik" aria-hidden="true"><i></i><i></i></span><strong>Açık</strong></button>
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="koyu"><span class="tema-onizleme koyu" aria-hidden="true"><i></i><i></i></span><strong>Koyu</strong></button>
+        </div>
+      </section>
+      <section class="tanisma-adim" data-adim="durust" aria-labelledby="tn_durust">
+        <div class="tanisma-isaret" id="tanisma_isaret"></div>
+        <h2 id="tn_durust">Küçüğüm, yanılabilirim.</h2>
+        <ul class="tanisma-ozellik">
+          <li><span class="ayar-simge"><svg class="simge"><use href="#i-bilgi"/></svg></span><span><strong>Önemli konularda doğrula</strong><small>Sağlık, hukuk, para gibi konularda başka kaynağa da bak.</small></span></li>
+          <li><span class="ayar-simge"><svg class="simge"><use href="#i-kilit"/></svg></span><span><strong>Sohbetlerin bu cihazda</strong><small>İstediğin an silebilirsin.</small></span></li>
+          <li><span class="ayar-simge"><svg class="simge"><use href="#i-yenile"/></svg></span><span><strong>Siyaset ve futbol yok</strong><small>Kimseye taraf tutmamak için bu konuları konuşmuyorum.</small></span></li>
+        </ul>
+      </section>
+      <section class="tanisma-adim katki" data-adim="katki" aria-labelledby="tn_katki">
+        <span class="katki-simge" aria-hidden="true"><svg class="simge"><use href="#i-begen"/></svg></span>
+        <h2 id="tn_katki">Büyümeme yardım eder misin?</h2>
+        <p>Ben küçük ve yeni bir modelim. Büyük modeller milyonlarca konuşmayla gelişti; ben ise ancak cevaplarımı görüp düzelterek gelişebilirim. İzin verirsen sorduğun soru ve benim cevabım (önceki birkaç mesajla) Kaan ekibine gider, doğruluğu puanlanır ve yeni sürümleri eğitmekte kullanılır.</p>
+        <div class="secenekler" role="radiogroup" aria-labelledby="tn_katki">
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="acik"><span class="ayar-simge"><svg class="simge"><use href="#i-begen"/></svg></span><span><strong>Evet, ikisini de aç</strong><small>Cevapları paylaş + eğitimde kullanılabilir</small></span><em class="onerilen">Önerilen</em></button>
+          <button type="button" class="secenek" role="radio" aria-checked="false" data-deger="kapali"><span class="ayar-simge"><svg class="simge"><use href="#i-kilit"/></svg></span><span><strong>Şimdilik kapalı kalsın</strong><small>Yalnız senin seçtiğin cevaplar gider</small></span></button>
+        </div>
+        <p class="katki-not">Adın kayıtlarda yer almaz; paylaştıklarını istediğin an silebilir, kararını Ayarlar → Gizlilik ve veriler’den değiştirebilirsin. Telefon, adres, kimlik numarası gibi bilgileri yazma. <a href="/gizlilik#geri-bildirim" target="_blank" rel="noopener">Aydınlatma metni</a></p>
+      </section>
+      <section class="tanisma-adim hazir" data-adim="hazir" aria-labelledby="tn_hazir">
+        <div class="hazir-halka" id="tanisma_halka" aria-hidden="true">
+          <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle class="dolgu" cx="60" cy="60" r="52" pathLength="100"/></svg>
+          <span id="tanisma_yuzde">0%</span>
+          <svg class="simge hazir-tik"><use href="#i-tik"/></svg>
+        </div>
+        <h2 id="tn_hazir">Seni tanıyorum…</h2>
+        <ul class="hazir-liste" id="tanisma_ozet" aria-live="polite"></ul>
+      </section>
+    </div>
+    <div class="tanisma-alt">
+      <button type="button" class="giris-dugme tanisma-ileri" id="tanisma_ileri">Başlayalım</button>
+      <button type="button" class="metin-dugme" id="tanisma_ikincil">Hesabım var, giriş yap</button>
+    </div>
+  </div>
+
+  <!-- Yaş doğrulaması (products/kapi/yas.py): süzgeç 18 altı ifadesi görünce açılır; hareketli selfie, kareler sunucuda anlık işlenir, saklanmaz -->
+  <div class="giris-ekrani" id="yas" role="dialog" aria-modal="true" aria-labelledby="yas_baslik" hidden>
+    <div class="giris-kart yas-kart yas-v2">
+      <div class="yas-halka" id="yas_halka" data-durum="bekle" aria-hidden="true">
+        <svg class="yas-cizgiler" id="yas_cizgiler" viewBox="0 0 200 200"></svg>
+        <div class="yas-daire">
+          <svg class="yas-siluet" viewBox="0 0 100 100"><circle cx="50" cy="38" r="17"/><path d="M18 92c3-19 17-29 32-29s29 10 32 29"/></svg>
+          <video id="yas_video" playsinline muted autoplay></video>
+          <span class="yas-tarama"></span>
+        </div>
+        <span class="yas-ok" id="yas_ok"><i></i><i></i></span>
+        <svg class="yas-tik" viewBox="0 0 52 52"><path d="M15 27l7.5 7.5L38 19"/></svg>
+        <span class="yas-rozet">18+</span>
+      </div>
+      <h2 id="yas_baslik">Kısa bir yaş doğrulaması</h2>
+      <p class="giris-aciklama" id="yas_aciklama"></p>
+      <ol class="yas-adimlar" id="yas_adimlar" aria-hidden="true"></ol>
+      <p class="yas-komut" id="yas_komut" aria-live="assertive"></p>
+      <div id="yas_giris">
+        <ul class="tanisma-ozellik yas-bilgi">
+          <li><span class="ayar-simge"><svg class="simge"><use href="#i-kilit"/></svg></span><span><strong>Görüntün kaydedilmez</strong><small>Kareler sunucuda anlık işlenir, hemen silinir. Yalnız “18+” sonucu kalır.</small></span></li>
+          <li><span class="ayar-simge"><svg class="simge"><use href="#i-kisi"/></svg></span><span><strong>Kim olduğun tespit edilmez</strong><small>Yalnız yaş tahmin edilir; yüzün hiçbir kayıtla karşılaştırılmaz.</small></span></li>
+        </ul>
+        <label class="yas-riza">
+          <span>Yüz görüntümün yaşımı tahmin etmek için anlık işlenmesine açık rıza veriyorum. <a href="/gizlilik#yas" target="_blank" rel="noopener">Ayrıntılar</a></span>
+          <input type="checkbox" id="yas_riza" role="switch">
+        </label>
+        <button class="giris-dugme" id="yas_basla" type="button">Kamerayı aç</button>
+      </div>
+      <p class="giris-ileti" id="yas_ileti" role="alert" hidden></p>
+      <button type="button" class="metin-dugme" id="yas_kapat" hidden>Vazgeç</button>
+    </div>
+  </div>
+
+  <!-- Planlar (js/premium.js): telefonda tam ekran, masaüstünde geniş pencere; üç plan yan yana -->
+  <dialog class="ayarlar planlar-katman" id="planlar" aria-labelledby="planlar_baslik">
+    <div class="pl-ic">
+      <div class="pl-ust">
+        <button type="button" class="geri-dugme" id="planlar_geri"><svg class="simge" aria-hidden="true"><use href="#i-sol"/></svg><span>Hesap</span></button>
+        <h2 id="planlar_baslik" tabindex="-1" autofocus>Planlar</h2>
+        <button type="button" class="simge-dugme" id="planlar_kapat" aria-label="Planları kapat"><svg class="simge" aria-hidden="true"><use href="#i-kapat"/></svg></button>
+      </div>
+      <div class="pl-grid" id="planlar_kart"></div>
+      <div class="pl-alt">
+        <button type="button" class="metin-dugme" id="planlar_endeks">Fiyat nasıl belirleniyor?</button>
+        <div class="pl-test" id="prem_test" hidden>
+          <span>Test aboneliği:</span>
+          <button type="button" class="metin-dugme" data-plan="baslangic">Kaan Başlangıç</button>
+          <button type="button" class="metin-dugme" data-plan="arti">Kaan Artı</button>
+        </div>
+        <p class="ipucu riza-hata" id="prem_test_ileti" role="alert" hidden></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Yenilikler (js/yenilikler.js): güncellemeden sonra her kullanıcıya bir kez; Ayarlar → Hakkında → Yenilikler'den hepsi -->
+  <dialog class="ayarlar yenilik-pencere" id="yenilikler" aria-labelledby="yenilik_baslik">
+    <form method="dialog" class="ayarlar-ic">
+      <p class="yenilik-ust" id="yenilik_tarih"></p>
+      <h2 id="yenilik_baslik">Kaan’da neler yeni?</h2>
+      <div class="yenilik-icerik" id="yenilik_icerik"></div>
+      <button type="submit" class="giris-dugme" id="yenilik_tamam">Devam</button>
+    </form>
+  </dialog>
+
+  <!-- Sesli sohbet (js/sesli_sohbet.js): konuş → Kaan sesli cevaplar → yeniden dinler. Mesajlar sohbete normal yazılır. -->
+  <div class="sesli" id="sesli" tabindex="-1" role="dialog" aria-modal="true" aria-labelledby="sesli_baslik" data-durum="bekliyor" hidden>
+    <h2 class="sesli-baslik" id="sesli_baslik">Sesli sohbet</h2>
+    <button type="button" class="sesli-kure" id="sesli_kure" aria-describedby="sesli_durum">
+      <span class="sesli-halka" aria-hidden="true"></span><span class="sesli-halka" aria-hidden="true"></span>
+      <canvas class="tas-yuzey" id="sesli_kure_tas" aria-hidden="true"></canvas>
+    </button>
+    <p class="sesli-durum" id="sesli_durum" aria-live="polite">Konuşmak için dokun</p>
+    <p class="sesli-metin" id="sesli_metin" data-kim="" aria-live="off"></p>
+    <div class="sesli-alt">
+      <button type="button" class="sesli-dugme" id="sesli_duraklat" aria-pressed="false" aria-label="Dinlemeyi duraklat" title="Dinlemeyi duraklat"><svg class="simge" aria-hidden="true"><use href="#i-mikrofon"/></svg></button>
+      <button type="button" class="sesli-dugme sesli-bitir" id="sesli_bitir" aria-label="Sesli sohbeti bitir" title="Sesli sohbeti bitir (Esc)"><svg class="simge" aria-hidden="true"><use href="#i-kapat"/></svg></button>
+    </div>
+  </div>
+
+  <!-- Kullanıcı adı (js/kullanici_adi.js): adı olmayan her girişli kullanıcıya bir kez sorulur; Ayarlar → Hesap'tan değişir -->
+  <dialog class="ayarlar kadi-pencere" id="kadi_pencere" aria-labelledby="kadi_baslik" aria-describedby="kadi_aciklama">
+    <form method="dialog" class="ayarlar-ic" id="kadi_form" novalidate>
+      <span class="kadi-simge" aria-hidden="true"><svg class="simge"><use href="#i-kisi"/></svg></span>
+      <h2 id="kadi_baslik">Kullanıcı adını seç</h2>
+      <p class="ipucu" id="kadi_aciklama">Herkesin kendine ait tek bir adı olur. Harf, rakam, nokta ve alt çizgi kullanabilirsin; 3–20 karakter.</p>
+      <label class="kadi-alan"><span class="kadi-on" aria-hidden="true">@</span><input id="kadi_girdi" aria-label="Kullanıcı adı" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" maxlength="20" enterkeyhint="done"></label>
+      <p class="kadi-durum" id="kadi_durum" aria-live="polite"></p>
+      <button type="submit" class="giris-dugme" id="kadi_kaydet" disabled>Kaydet</button>
+      <button type="button" class="metin-dugme kadi-sonra" id="kadi_sonra">Sonra</button>
+    </form>
+  </dialog>
+
+  <!-- Ayarlar -->
+  <!-- İlk girişte bir kez: izinler kapalı gelir (kullanıcı kendisi açar); "Devam et" denene kadar hiçbir şey saklanmaz (GERI_BILDIRIM_SOZLESMESI §2) -->
+  <dialog class="ayarlar riza-pencere" id="riza_pencere" aria-labelledby="riza_p_baslik" aria-describedby="riza_p_giris">
+    <form method="dialog" class="ayarlar-ic" id="riza_p_form">
+      <div class="riza-p-ust">
+        <span class="riza-p-simge" aria-hidden="true"><svg class="simge"><use href="#i-begen"/></svg></span>
+        <h2 id="riza_p_baslik">Kaan’ın gelişmesine yardım et</h2>
+        <p id="riza_p_giris">Kaan küçük ve yeni bir model. Cevaplarını görüp düzeltebilirsek çok daha hızlı gelişir. Aşağıdaki iki izin <strong>kapalı geliyor</strong>; yardım etmek istersen aç. Kararını sonra da <em>Ayarlar → Hesap</em>’tan değiştirebilirsin.</p>
+      </div>
+      <div class="riza">
+        <div class="riza-satir">
+          <span class="riza-metin"><strong id="riza_pd_ad">Cevapları değerlendirme için paylaş</strong><small id="riza_pd_acik">Sorduğun soru, Kaan’ın cevabı ve önceki birkaç mesaj Kaan ekibine gider; doğruluğu puanlanır.</small></span>
+          <button type="button" class="anahtar" role="switch" id="riza_p_degerlendirme" aria-checked="false" aria-labelledby="riza_pd_ad" aria-describedby="riza_pd_acik"><i></i></button>
+        </div>
+        <div class="riza-satir">
+          <span class="riza-metin"><strong id="riza_pe_ad">Modeli eğitmek için de kullanılabilir</strong><small id="riza_pe_acik">Kapalıysa paylaştıkların yalnızca ölçüm için kullanılır, eğitime girmez.</small></span>
+          <button type="button" class="anahtar" role="switch" id="riza_p_egitim" aria-checked="false" aria-labelledby="riza_pe_ad" aria-describedby="riza_pe_acik"><i></i></button>
+        </div>
+        <p class="ipucu">Adın kayıtlarda yer almaz; paylaştıklarını istediğin an silebilirsin. Telefon, adres, T.C. kimlik numarası gibi bilgileri yazma. <a href="/gizlilik#geri-bildirim" target="_blank" rel="noopener">Aydınlatma metni</a></p>
+        <p class="ipucu riza-p-tanisma" id="riza_p_tanisma" hidden>Tanışmada ikisini de açmayı seçtin. Onaylamak için “Devam et”e dokun; istersen önce değiştirebilirsin.</p>
+        <p class="ipucu riza-hata" id="riza_p_ileti" role="alert" hidden></p>
+      </div>
+      <button type="submit" class="giris-dugme" id="riza_p_devam">Devam et</button>
+    </form>
+  </dialog>
+
+  <dialog class="ayarlar" id="ayarlar" aria-labelledby="ayarlar_baslik">
+    <!-- Ayarlar (skill kaan-tasarim §2-3): iOS Ayarlar gibi bölümler; bölüm başlığı kartın üstünde, açıklama altında -->
+    <form method="dialog" class="ayarlar-ic" id="ayarlar_form">
+      <div class="ayarlar-ust">
+        <button type="button" class="simge-dugme" id="ayarlar_kapat" aria-label="Ayarları kapat"><svg class="simge" aria-hidden="true"><use href="#i-kapat"/></svg></button>
+      </div>
+
+      <div class="ayar-yigin" id="ayar_yigin">
+      <div class="ayar-sayfa kok etkin" id="ayar_kok">
+      <h2 class="ayar-buyuk-baslik" id="ayarlar_baslik" tabindex="-1" autofocus>Ayarlar</h2>
+      <section class="bolum profil" id="profil_kart" hidden>
+        <button type="button" class="grup profil-ic" data-sayfa="hesap_karti" aria-label="Hesap ve güvenlik">
+          <span class="profil-harf" id="profil_harf" aria-hidden="true">K</span>
+          <span class="profil-yazi">
+            <span class="profil-ad" id="hesap_ad"></span>
+            <span class="profil-kadi" id="profil_kadi"></span>
+            <span class="profil-cubuk" aria-hidden="true"><i id="hesap_kota_cubuk"></i></span>
+            <span class="ipucu" id="hesap_kota"></span>
+          </span>
+          <svg class="simge ayar-ok" aria-hidden="true"><use href="#i-sol"/></svg>
+        </button>
+      </section>
+      <section class="bolum">
+        <div class="grup satirlar">
+          <button type="button" class="ayar-satir" data-sayfa="ayar_gorunum"><span class="ayar-simge" aria-hidden="true"><svg class="simge"><use href="#i-gun"/></svg></span><span class="ayar-ad">Görünüm</span><span class="ayar-ozet" id="ozet_gorunum"></span><svg class="simge ayar-ok" aria-hidden="true"><use href="#i-sol"/></svg></button>
+          <button type="button" class="ayar-satir" data-sayfa="ses_grubu"><span class="ayar-simge" aria-hidden="true"><svg class="simge"><use href="#i-ses"/></svg></span><span class="ayar-ad">Ses</span><span class="ayar-ozet" id="ozet_ses"></span><svg class="simge ayar-ok" aria-hidden="true"><use href="#i-sol"/></svg></button>
+          <button type="button" class="ayar-satir" data-sayfa="ayar_cevaplar"><span class="ayar-simge" aria-hidden="true"><svg class="simge"><use href="#i-ayar"/></svg></span><span class="ayar-ad">Cevaplar</span><span class="ayar-ozet"></span><svg class="simge ayar-ok" aria-hidden="true"><use href="#i-sol"/></svg></button>
+        </div>
+      </section>
+      <section class="bolum">
+        <div class="grup satirlar">
+          <button type="button" class="ayar-satir" data-sayfa="ayar_durum"><span class="ayar-simge" aria-hidden="true"><svg class="simge"><use href="#i-grafik"/></svg></span><span class="ayar-ad">Dürüm Endeksi</span><span class="ayar-ozet" id="ozet_durum"></span><svg class="simge ayar-ok" aria-hidden="true"><use href="#i-sol"/></svg></button>
+        </div>
+      </section>
+      <section class="bolum">
+        <div class="grup satirlar">
+          <button type="button" class="ayar-satir" data-sayfa="gizlilik_grubu"><span class="ayar-simge" aria-hidden="true"><svg class="simge"><use href="#i-kilit"/></svg></span><span class="ayar-ad">Gizlilik ve veriler</span><span class="ayar-ozet"></span><svg class="simge ayar-ok" aria-hidden="true"><use href="#i-sol"/></svg></button>
+          <button type="button" class="ayar-satir" data-sayfa="hesap_karti"><span class="ayar-simge" aria-hidden="true"><svg class="simge"><use href="#i-kisi"/></svg></span><span class="ayar-ad">Hesap ve güvenlik</span><span class="ayar-ozet"></span><svg class="simge ayar-ok" aria-hidden="true"><use href="#i-sol"/></svg></button>
+        </div>
+      </section>
+      <section class="bolum">
+        <div class="grup satirlar">
+          <button type="button" class="ayar-satir" data-sayfa="ayar_hakkinda"><span class="ayar-simge" aria-hidden="true"><svg class="simge"><use href="#i-bilgi"/></svg></span><span class="ayar-ad">Hakkında</span><span class="ayar-ozet" id="ozet_surum"></span><svg class="simge ayar-ok" aria-hidden="true"><use href="#i-sol"/></svg></button>
+          <button type="button" class="ayar-satir" data-sayfa="ayar_klavye"><span class="ayar-simge" aria-hidden="true"><svg class="simge"><use href="#i-klavye"/></svg></span><span class="ayar-ad">Klavye kısayolları</span><span class="ayar-ozet"></span><svg class="simge ayar-ok" aria-hidden="true"><use href="#i-sol"/></svg></button>
+        </div>
+      </section>
+      </div>
+      <section class="bolum ayar-sayfa" id="ayar_gorunum" data-baslik="Görünüm">
+        <div class="grup">
+          <div class="segment" role="radiogroup" aria-label="Tema">
+            <label><input type="radio" name="tema" value="sistem"><span>Sistem</span></label>
+            <label><input type="radio" name="tema" value="acik"><span>Açık</span></label>
+            <label><input type="radio" name="tema" value="koyu"><span>Koyu</span></label>
+          </div>
+          <div class="satir-ayrac"></div>
+          <p class="satir-ad" id="yazi_boyu_ad">Cevap yazısı</p>
+          <div class="segment" role="radiogroup" aria-labelledby="yazi_boyu_ad">
+            <label><input type="radio" name="yazi_boyu" value="kucuk"><span class="yb-kucuk">Aa</span></label>
+            <label><input type="radio" name="yazi_boyu" value="normal"><span class="yb-normal">Aa</span></label>
+            <label><input type="radio" name="yazi_boyu" value="buyuk"><span class="yb-buyuk">Aa</span></label>
+          </div>
+        </div>
+      </section>
+
+      <section class="bolum ayar-sayfa" id="ses_grubu" data-baslik="Ses" hidden>
+        <div class="grup">
+          <div class="ses-okuma">
+            <p class="satir-ad" id="ses_oku_ad">Cevapları sesli oku</p>
+            <div class="segment" role="radiogroup" aria-labelledby="ses_oku_ad">
+              <label><input type="radio" name="ses_oku" value="kapali"><span>Kapalı</span></label>
+              <label><input type="radio" name="ses_oku" value="sesle"><span>Sesle sorunca</span></label>
+              <label><input type="radio" name="ses_oku" value="her"><span>Her cevapta</span></label>
+            </div>
+            <div class="kaydirgac">
+              <label for="ses_hiz">Okuma hızı</label>
+              <output id="ses_hiz_deger" for="ses_hiz"></output>
+            </div>
+            <input type="range" id="ses_hiz" min="0.7" max="1.6" step="0.1">
+          </div>
+          <label class="ses-hemen" hidden><input type="checkbox" id="ses_hemen"><span>Konuşunca hemen gönder <small class="ipucu">Kapalıyken söylediğin yazı kutusuna gelir, sen gönderirsin.</small></span></label>
+        </div>
+        <p class="bolum-not ses-okuma">Cevaplar cihazının kendi Türkçe sesiyle, cihazında okunur. Tek bir cevabı okutmak için altındaki hoparlör düğmesine bas.</p>
+      </section>
+
+      <section class="bolum ayar-sayfa" id="ayar_cevaplar" data-baslik="Cevaplar">
+        <div class="grup">
+          <div class="kaydirgac">
+            <label for="ayar_sicaklik">Yaratıcılık</label>
+            <output id="ayar_sicaklik_deger" for="ayar_sicaklik"></output>
+          </div>
+          <input type="range" id="ayar_sicaklik" min="0" max="1.5" step="0.05">
+          <p class="ipucu">Düşük değer daha tutarlı, yüksek değer daha dağınık cevaplar verir.</p>
+          <div class="satir-ayrac"></div>
+          <button type="button" class="satir-dugme" id="ayar_sifirla">Varsayılana dön</button>
+        </div>
+      </section>
+
+      <section class="bolum ayar-sayfa" id="ayar_durum" data-baslik="Dürüm Endeksi">
+        <div class="durum-icerik" id="durum_icerik" aria-live="polite"></div>
+      </section>
+
+      <section class="bolum ayar-sayfa" id="gizlilik_grubu" data-baslik="Gizlilik ve veriler">
+        <div class="grup">
+          <div class="riza" id="riza_kutu" hidden>
+            <p class="satir-ad">Kaan’ın gelişmesine yardım et</p>
+            <div class="riza-satir">
+              <span class="riza-metin"><strong id="riza_d_ad">Cevapları değerlendirme için paylaş</strong><small id="riza_d_acik">Açıkken her cevap; sorun ve önceki birkaç mesajla birlikte Kaan ekibine gider, doğruluğu puanlanır. Kapalıyken yalnızca senin seçtiğin cevaplar gider.</small></span>
+              <button type="button" class="anahtar" role="switch" id="riza_degerlendirme" aria-checked="false" aria-labelledby="riza_d_ad" aria-describedby="riza_d_acik"><i></i></button>
+            </div>
+            <div class="riza-satir">
+              <span class="riza-metin"><strong id="riza_e_ad">Paylaştıklarım modeli eğitmek için de kullanılabilir</strong><small id="riza_e_acik">Kapatırsan paylaştıkların yalnızca ölçüm için kullanılır, eğitime girmez; önceki paylaşımlarından da kalkar.</small></span>
+              <button type="button" class="anahtar" role="switch" id="riza_egitim" aria-checked="false" aria-labelledby="riza_e_ad" aria-describedby="riza_e_acik"><i></i></button>
+            </div>
+            <p class="ipucu riza-hata" id="riza_ileti" role="alert" hidden></p>
+            <details class="paylasimlar" id="paylasimlar" hidden>
+              <summary id="paylasim_ozet">Paylaştıkların</summary>
+              <ul class="paylasim-listesi" id="paylasim_listesi"></ul>
+              <button type="button" class="metin-dugme tehlike" id="paylasim_hepsini_sil">Tümünü sil</button>
+            </details>
+            <div class="satir-ayrac"></div>
+          </div>
+          <button type="button" class="satir-dugme tehlike" id="hepsini_sil">Tüm sohbetleri sil</button>
+        </div>
+        <p class="bolum-not">Sohbetlerin yalnızca bu cihazda durur. Telefon, adres, T.C. kimlik numarası gibi kişisel bilgileri yazma. Ayrıntı: <a href="/gizlilik" target="_blank" rel="noopener">aydınlatma metni</a>.</p>
+      </section>
+
+      <section class="bolum ayar-sayfa" id="hesap_karti" data-baslik="Hesap ve güvenlik" hidden>
+        <div class="grup">
+          <button type="button" class="satir-dugme" id="hesap_kadi">Kullanıcı adı <span class="satir-deger"><b id="hesap_kadi_deger"></b> <span aria-hidden="true">›</span></span></button>
+          <div class="satir-ayrac"></div>
+          <p class="satir-ad" id="hesap_giris"></p>
+          <button type="button" class="satir-dugme" id="hesap_bagla" hidden>Hesabını Google ya da e-postaya bağla <span aria-hidden="true">›</span></button>
+          <div class="satir-ayrac"></div>
+          <p class="hesap-yas" id="hesap_yas"><span id="hesap_yas_metin"></span> <button type="button" class="metin-dugme" id="hesap_yas_dogrula" hidden>Yaşını doğrula</button></p>
+          <div class="cihazlar" id="cihaz_kutu" hidden>
+            <div class="satir-ayrac"></div>
+            <p class="satir-ad" id="cihaz_baslik">Oturum açık cihazlar</p>
+            <ul class="cihaz-listesi" id="cihaz_listesi" aria-labelledby="cihaz_baslik"></ul>
+            <p class="ipucu" id="cihaz_ipucu"></p>
+          </div>
+          <div class="satir-ayrac"></div>
+          <a class="satir-dugme yonetim-bag" id="yonetim_bag" href="/yonetim/" hidden>Değerlendirme paneli <span aria-hidden="true">›</span></a>
+          <button type="button" class="satir-dugme tehlike" id="hesap_cikis">Çıkış yap</button>
+        </div>
+        <section class="bolum" id="premium_bolum">
+          <h4 class="bolum-baslik">Planın</h4>
+          <div id="prem_yuk" aria-live="polite"></div>
+          <div class="prem-icerik" id="prem_icerik" hidden>
+            <div class="grup prem-ozet">
+              <p class="prem-plan-ad"><span id="prem_ad"></span><span class="prem-rozet" id="prem_test_rozet" hidden>Test</span></p>
+              <p class="ipucu" id="prem_tarih" hidden></p>
+              <div class="ku-yer" id="prem_kullanim"></div>
+              <div class="prem-hak" id="prem_hak_kap" hidden>
+                <span class="profil-cubuk" aria-hidden="true"><i id="prem_hak_cubuk"></i></span>
+                <p class="ipucu" id="prem_hak"></p>
+              </div>
+              <button type="button" class="giris-dugme prem-gor" id="planlar_ac" hidden>Planları gör</button>
+              <div class="prem-yonet" id="prem_yonet" hidden>
+                <a class="metin-dugme" id="prem_yonet_bag" target="_blank" rel="noopener">Aboneliği yönet</a>
+                <p class="ipucu">İptal Google Play’den yapılır; dönem sonuna kadar planın açık kalır.</p>
+              </div>
+            </div>
+            <p class="bolum-not prem-uyari" id="prem_durum_not" hidden></p>
+          </div>
+        </section>
+        <div class="grup hesap-sil-grup">
+          <button type="button" class="satir-dugme tehlike" id="hesap_sil_ac" aria-expanded="false" aria-controls="hesap_sil">Hesabımı sil <span aria-hidden="true">›</span></button>
+          <div class="hesap-sil" id="hesap_sil" hidden>
+            <p class="ipucu">Hesabın, günlük hakkın, izinlerin, paylaştığın cevaplar ve bu cihazdaki sohbetlerin <strong>kalıcı olarak</strong> silinir. Giriş bilgilerin Google Firebase’den de silinir. Bu geri alınamaz.</p>
+            <div class="hesap-sil-alanlar" id="hesap_sil_alanlar" hidden>
+              <p class="ipucu">Sen olduğunu doğrulamak için e-postanı ve şifreni yaz.</p>
+              <label class="giris-alan"><span>E-posta</span><input id="hesap_sil_eposta" type="email" autocomplete="username" inputmode="email" spellcheck="false" maxlength="254"></label>
+              <label class="giris-alan"><span>Şifre</span><input id="hesap_sil_parola" type="password" autocomplete="current-password" maxlength="128"></label>
+            </div>
+            <p class="ipucu riza-hata" id="hesap_sil_ileti" role="alert" hidden></p>
+            <button type="button" class="giris-dugme sil-dugme" id="hesap_sil_dugme">Hesabımı kalıcı olarak sil</button>
+          </div>
+        </div>
+        <p class="bolum-not">Hesabını silmek yerine yalnızca paylaştıklarını silmek istersen: Ayarlar → Gizlilik ve veriler.</p>
+      </section>
+
+      <section class="bolum ayar-sayfa" id="ayar_hakkinda" data-baslik="Hakkında">
+        <div class="grup model-karti" id="model_karti" aria-live="polite">
+          <dl id="model_bilgi"><div><dt>Durum</dt><dd>Bilgi alınamadı</dd></div></dl>
+          <div class="satir-ayrac"></div>
+          <button type="button" class="satir-dugme" id="tanisma_ac">Kaan’la tanış <span aria-hidden="true">›</span></button>
+          <button type="button" class="satir-dugme" id="yenilikler_ac">Yenilikler <span aria-hidden="true">›</span></button>
+          <a class="satir-dugme" href="/sss" target="_blank" rel="noopener">Sık sorulanlar <span aria-hidden="true">›</span></a>
+          <a class="satir-dugme" href="/sinirlar" target="_blank" rel="noopener">Kaan’ın sınırları <span aria-hidden="true">›</span></a>
+          <a class="satir-dugme" href="/gizlilik" target="_blank" rel="noopener">Gizlilik <span aria-hidden="true">›</span></a>
+          <a class="satir-dugme" href="/kosullar" target="_blank" rel="noopener">Kullanım koşulları <span aria-hidden="true">›</span></a>
+        </div>
+        <p class="bolum-not" id="model_uyari"></p>
+      </section>
+
+      <section class="bolum ayar-sayfa klavye-bolum" id="ayar_klavye" data-baslik="Klavye kısayolları">
+        <dl class="grup kisayol">
+          <div><dt>Gönder</dt><dd><kbd>Enter</kbd></dd></div>
+          <div><dt>Yeni satır</dt><dd><kbd>Shift</kbd> <kbd>Enter</kbd></dd></div>
+          <div><dt>Cevabı durdur</dt><dd><kbd>Esc</kbd></dd></div>
+          <div><dt>Sohbetlerde ara</dt><dd><kbd>Ctrl</kbd> <kbd>K</kbd></dd></div>
+          <div><dt>Yeni sohbet</dt><dd><kbd>Alt</kbd> <kbd>N</kbd></dd></div>
+          <div><dt>Sohbet listesini aç/kapat</dt><dd><kbd>Ctrl</kbd> <kbd>B</kbd></dd></div>
+          <div><dt>Ayarlar</dt><dd><kbd>Ctrl</kbd> <kbd>,</kbd></dd></div>
+        </dl>
+      </section>
+      </div>
+    </form>
+  </dialog>
+
+  <noscript><p style="padding:2rem;font-family:sans-serif">Kaan'ı kullanmak için JavaScript gerekir.</p></noscript>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Uygulama bildirimi: INTERNET, RECORD_AUDIO ve CAMERA (yaş doğrulaması); yedekleme kapalı, düz HTTP yasak. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!-- Ön kamerası olmayan cihazlar da kurabilsin; yaş ekranı kamerayı bulamazsa söyler. -->
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+    <uses-feature android:name="android.hardware.camera.front" android:required="false" />
+
+    <!-- API 30+ paket görünürlüğü: konuşma tanıma ve TTS hizmetlerini bulabilmek için. -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".KaanUygulamasi"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/veri_cikarma"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="@string/app_name"
+        android:theme="@style/Theme.Kaan"
+        android:usesCleartextTraffic="false">
+
+        <activity
+            android:name=".AnaEtkinlik"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- App Links: davet ve başvuru doğrulama bağlantıları (yol ayrıntısı kodda süzülür). -->
+            <intent-filter android:autoVerify="true">
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="https" android:host="kaan.tiyatrotist.com.tr" android:path="/" />
+                <data android:scheme="https" android:host="kaan.tiyatrotist.com.tr" android:pathPrefix="/basvuru" />
+            </intent-filter>
+            <!-- "Kaan'a sor": seçili metin menüsü ve paylaş sayfası; etiket yalnız süzgeçte, başlatıcı adı "Kaan" kalır. -->
+            <intent-filter android:label="@string/kaan_a_sor">
+                <action android:name="android.intent.action.PROCESS_TEXT" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+            <intent-filter android:label="@string/kaan_a_sor">
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

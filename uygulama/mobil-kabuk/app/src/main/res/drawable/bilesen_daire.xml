@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Mikrofon düğmesinin dairesi (sitedeki .mikrofon: yüzey-2) + dokunma dalgası -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#22000000">
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/b_yuzey2" />
+        </shape>
+    </item>
+</ripple>

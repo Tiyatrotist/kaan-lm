@@ -27,6 +27,7 @@ Tarayıcı açılır: http://127.0.0.1:8751. GPU gerekmez. Küçük model CPU'da
 | `yerel/` | Yerel sohbet sayfası |
 | `modeller/` | Model kartları ve indirme notları |
 | `docs/cikarilan-dersler/` | Projede yapılan hatalar ve çıkarılan dersler |
+| `uygulama/` | Web arayüzü, Android uygulaması ve kullanıcı kapısı (kişisel veriden arındırılmış) |
 
 ## Eğitim
 `source/README.md` komutları adım adım anlatır (`./source/kaan.sh --help`). Veri setleri depoda yok. Kendi Türkçe metninle eğitebilirsin.

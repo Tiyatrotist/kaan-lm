@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <title>Alfabe Studio — Kaan</title>
+  <link rel="stylesheet" href="/yazi/yazi.css">
+  <link rel="stylesheet" href="/stil/tokenlar.css">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body { display: grid; place-items: center; background: var(--zemin); color: var(--murekkep); font: 400 1rem/1.5 var(--yazi-arayuz); }
+    main { display: grid; justify-items: center; gap: 18px; padding: 24px; text-align: center; }
+    .halka { width: 36px; height: 36px; border-radius: 50%; border: 3px solid var(--cizgi); border-top-color: var(--vurgu); animation: don 0.8s linear infinite; }
+    a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border-radius: 999px; background: var(--vurgu); color: var(--vurgu-ustu); text-decoration: none; font-weight: 500; }
+    [hidden] { display: none !important; }
+    @keyframes don { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .halka { animation-duration: 2s; } }
+  </style>
+</head>
+<body>
+  <!-- Kaan → Alfabe Studio: kapı oturumuyla 60 sn.lik geçiş kodu alınır (products/kapi/studio.py), Studio o kodu kendi çerezine çevirir. -->
+  <main>
+    <div class="halka" id="halka" aria-hidden="true"></div>
+    <p id="durum" role="status">Studio açılıyor…</p>
+    <a id="geri" href="/" hidden>Kaan’a dön</a>
+  </main>
+  <script src="/giris/studio.js"></script>
+</body>
+</html>
